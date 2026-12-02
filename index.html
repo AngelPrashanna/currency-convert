@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="converter">
+            <h1>💱 Currency Converter</h1>
+            <p class="subtitle">Convert currencies with live exchange rates</p>
+
+            <label>Enter Amount</label>
+            <input type="number" id="amount" placeholder="Enter amount" min="0.01" step="any">
+
+            <div class="currency-box">
+                <div>
+                    <label>From</label>
+                    <select id="fromCurrency">
+                        <option value="INR">INR - Indian Rupee</option>
+                        <option value="USD">USD - US Dollar</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - British Pound</option>
+                        <option value="JPY">JPY - Japanese Yen</option>
+                        <option value="AUD">AUD - Australian Dollar</option>
+                        <option value="CAD">CAD - Canadian Dollar</option>
+                        <option value="AED">AED - UAE Dirham</option>
+                    </select>
+                </div>
+
+                <button id="swapBtn" class="swap">⇄</button>
+
+                <div>
+                    <label>To</label>
+                    <select id="toCurrency">
+                        <option value="USD">USD - US Dollar</option>
+                        <option value="INR">INR - Indian Rupee</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - British Pound</option>
+                        <option value="JPY">JPY - Japanese Yen</option>
+                        <option value="AUD">AUD - Australian Dollar</option>
+                        <option value="CAD">CAD - Canadian Dollar</option>
+                        <option value="AED">AED - UAE Dirham</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="convertBtn" class="convert-btn">Convert Currency</button>
+            <button id="clearBtn" class="clear-btn">Clear</button>
+
+            <div class="result" id="result">
+                <p>Converted Amount</p>
+                <h2 id="convertedAmount">0.00</h2>
+                <p id="exchangeRate">Exchange rate will appear here</p>
+            </div>
+
+            <p id="status"></p>
+            <p id="updatedTime"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
